@@ -1,5 +1,5 @@
 
-Controls
+# Controls
 
 Mouse Mode
 * Swipe to move mouse pointer
