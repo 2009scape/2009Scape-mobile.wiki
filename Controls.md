@@ -4,12 +4,14 @@
 Mouse Mode
 * Swipe to move mouse pointer
 * Tap to click
-* Twofinger tap to rightclick
-* Long press for 2 seconds for a drag-click for organizing inventory ect.
+* Two-finger tap to rightclick
+* Camera control with the Camera button or enable Touch Controls and swipe
 
 Touch Mode
 * Tap to click. 
-* Right click with the Mouse2 Button
+* Right click with a long press
+* Swipe to pan camera
+
 
 Camera Zoom
 * Enter Touch Mode and pinch in or out to control Zoom.
